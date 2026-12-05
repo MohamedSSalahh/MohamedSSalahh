@@ -41,7 +41,7 @@ Long-term or project-based roles where I can combine beautiful frontends with re
 ### 📩 **Let's Connect!**
 
 <p >
-  <a href="https://merndev.space/" target="_blank">
+  <a href="[https://merndev.space/](https://mo-portfolio2025.vercel.app/)" target="_blank">
     <img src="https://img.shields.io/badge/Portfolio-blue?style=for-the-badge&logo=vercel" alt="Portfolio Badge" />
   </a>
   <a href="mailto:hsalahxxxc@gmail.com" target="_blank">
